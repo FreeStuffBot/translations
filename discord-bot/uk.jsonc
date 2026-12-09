@@ -30,52 +30,52 @@
   "announcement_header": "Безкоштовна гра!",
 
   // {prices}
-  "announcement_price_assets": "",
+  "announcement_price_assets": "{prices}",
 
   // {prices} until {date}
-  "announcement_price_assets_until": "",
+  "announcement_price_assets_until": "{prices} до {date}",
 
   // Claim for **Free**
-  "announcement_price_gamepass": "",
+  "announcement_price_gamepass": "Отримати **Безкоштовно**",
 
   // Claim for **Free** until {date}
-  "announcement_price_gamepass_until": "",
+  "announcement_price_gamepass_until": "Отримати **безкоштовно** до {date}",
 
   // {prices}
-  "announcement_price_generic": "",
+  "announcement_price_generic": "{prices}",
 
   // {prices} until {date}
-  "announcement_price_generic_until": "",
+  "announcement_price_generic_until": "{prices} до {date}",
 
   // {prices}
-  "announcement_price_keep": "",
+  "announcement_price_keep": "{prices}",
 
   // {prices} until {date}
-  "announcement_price_keep_until": "",
+  "announcement_price_keep_until": "{prices} до {date}",
 
   // **Free on mobile**
-  "announcement_price_mobile": "",
+  "announcement_price_mobile": "**Безкоштовно на мобільному**",
 
   // **Free on mobile** until {date}
-  "announcement_price_mobile_until": "",
+  "announcement_price_mobile_until": "**Безкоштовно на мобільних** до {date}",
 
   // {prices}
-  "announcement_price_other": "",
+  "announcement_price_other": "{prices}",
 
   // {prices} until {date}
-  "announcement_price_other_until": "",
+  "announcement_price_other_until": "{prices} до {date}",
 
   // Claim for **Free**
-  "announcement_price_prime": "",
+  "announcement_price_prime": "Отримати **безкоштовно**",
 
   // Claim for **Free** until {date}
-  "announcement_price_prime_until": "",
+  "announcement_price_prime_until": "Отримайте **безкоштовно** до {date}",
 
   // **Free to play**
-  "announcement_price_timed": "",
+  "announcement_price_timed": "**Грати безкоштовно**",
 
   // **Free to play** until {date}
-  "announcement_price_timed_until": "",
+  "announcement_price_timed_until": "**Грати безкоштовно** до {date}",
 
   // Free
   "announcement_pricetag_free": "Безкоштовно",
@@ -90,10 +90,10 @@
   "announcement_thread_name_assets_multiple_outside": "",
 
   // {name}
-  "announcement_thread_name_assets_single_below": "",
+  "announcement_thread_name_assets_single_below": "{name}",
 
   // Gamedev asset for free: {name}!
-  "announcement_thread_name_assets_single_outside": "",
+  "announcement_thread_name_assets_single_outside": "Безкоштовний ресурс для розробників ігор: {name}!",
 
   // {names}
   "announcement_thread_name_gamepass_multiple_below": "{names}",
@@ -120,16 +120,16 @@
   "announcement_thread_name_keep_single_outside": "{name} безкоштовно!",
 
   // {names}
-  "announcement_thread_name_mobile_multiple_below": "",
+  "announcement_thread_name_mobile_multiple_below": "{names}",
 
   // {amount} free games for mobile!
-  "announcement_thread_name_mobile_multiple_outside": "",
+  "announcement_thread_name_mobile_multiple_outside": "{amount} безкоштовних ігор для мобільних пристроїв!",
 
   // {name}
-  "announcement_thread_name_mobile_single_below": "",
+  "announcement_thread_name_mobile_single_below": "{name}",
 
   // Free mobile game: {name}!
-  "announcement_thread_name_mobile_single_outside": "",
+  "announcement_thread_name_mobile_single_outside": "Безкоштовна мобільна гра: {name}!",
 
   // {names}
   "announcement_thread_name_other_multiple_below": "{names}",
@@ -171,49 +171,49 @@
   "announcement_title_statement": "{title} Безкоштовно!",
 
   // Copyright
-  "attribute_copyright_name": "",
+  "attribute_copyright_name": "Авторські права",
 
   // Description
-  "attribute_description_name": "",
+  "attribute_description_name": "Опис",
 
   // Flags
   "attribute_flags_name": "",
 
   // Images
-  "attribute_images_name": "",
+  "attribute_images_name": "Зображення",
 
   // Kind
-  "attribute_kind_name": "",
+  "attribute_kind_name": "Тип",
 
   // Notice
-  "attribute_notice_name": "",
+  "attribute_notice_name": "Повідомлення",
 
   // Platforms
-  "attribute_platforms_name": "",
+  "attribute_platforms_name": "Платформи",
 
   // Price
-  "attribute_prices_name": "",
+  "attribute_prices_name": "Ціна",
 
   // Rating
-  "attribute_rating_name": "",
+  "attribute_rating_name": "Рейтинг",
 
   // Store
-  "attribute_store_name": "",
+  "attribute_store_name": "Магазин",
 
   // Tags
-  "attribute_tags_name": "",
+  "attribute_tags_name": "Теги",
 
   // Title
-  "attribute_title_name": "",
+  "attribute_title_name": "Назва",
 
   // Type
-  "attribute_type_name": "",
+  "attribute_type_name": "Тип",
 
   // Until
-  "attribute_until_name": "",
+  "attribute_until_name": "До",
 
   // URLs
-  "attribute_urls_name": "",
+  "attribute_urls_name": "URLs",
 
   // An error occurred!
   "cmd_error_fatal_1": "Виникла помилка!",
@@ -234,10 +234,10 @@
   "cmd_error_readd_2": "Спробуйте видалити бота з вашого сервера і додати його знову. Якщо це не допоможе, [будь ласка, приєднайтеся до сервера підтримки]({discordInvite}).",
 
   // + {count} more
-  "cmd_free_and_more": "",
+  "cmd_free_and_more": "+ ще {count}",
 
   // F2P
-  "cmd_free_badge_timed": "",
+  "cmd_free_badge_timed": "F2P",
 
   // **Ends soon:**
   "cmd_free_ends_soon": "**Закінчується незабаром:**",
@@ -255,43 +255,43 @@
   "cmd_free_title": "Ці ігри зараз безкоштовні:",
 
   // Gamedev Assets (100% off)
-  "cmd_free_title_assets": "",
+  "cmd_free_title_assets": "Ресурси для розробки ігор (знижка 100 %)",
 
   // Free on Epic Games Store
-  "cmd_free_title_epic": "",
+  "cmd_free_title_epic": "Безкоштовно в Epic Games Store",
 
   // Free on Fab
-  "cmd_free_title_fab": "",
+  "cmd_free_title_fab": "Безкоштовно на Fab",
 
   // Currently on Xbox Game Pass
-  "cmd_free_title_gamepass": "",
+  "cmd_free_title_gamepass": "Наразі у Xbox Game Pass",
 
   // Free on GOG
-  "cmd_free_title_gog": "",
+  "cmd_free_title_gog": "Безкоштовно на GOG",
 
   // Free on Google Play Store
-  "cmd_free_title_gplay": "",
+  "cmd_free_title_gplay": "Безкоштовно в Google Play Store",
 
   // Free on Humble Bundle
-  "cmd_free_title_humble": "",
+  "cmd_free_title_humble": "Безкоштовно на Humble Bundle",
 
   // Free on itch.io
-  "cmd_free_title_itch": "",
+  "cmd_free_title_itch": "Безкоштовно на itch.io",
 
   // Currently free to keep (100% off)
   "cmd_free_title_keep": "Зараз безкоштовно (знижка 100%)",
 
   // Free Mobile Games
-  "cmd_free_title_mobile": "",
+  "cmd_free_title_mobile": "Безкоштовні мобільні ігри",
 
   // Free on Origin
-  "cmd_free_title_origin": "",
+  "cmd_free_title_origin": "Безкоштовно на Origin",
 
   // Free on other stores
-  "cmd_free_title_other": "Інша халява (знижка 100%)",
+  "cmd_free_title_other": "Безкоштовно в інших магазинах",
 
   // Currently on Prime Gaming
-  "cmd_free_title_prime": "",
+  "cmd_free_title_prime": "Наразі у Prime Gaming",
 
   // Prime Gaming: Games
   "cmd_free_title_primegames": "Prime Gaming: Ігри",
@@ -306,7 +306,7 @@
   "cmd_free_title_timed": "Зараз можна грати безкоштовно",
 
   // Free on Ubisoft
-  "cmd_free_title_ubi": "",
+  "cmd_free_title_ubi": "Безкоштовно на Ubisoft",
 
   // until
   "cmd_free_until": "до",
@@ -342,10 +342,10 @@
   "cmd_resend_invalid_webhook_2": "Звучить страшно. Для того, щоб виправити це, спробуйте змінити канал на інший, а потім знову на {channel}. Якщо помилка не зникне, зверніться до служби підтримки!",
 
   // Whoops!
-  "cmd_resend_nosend_1": "",
+  "cmd_resend_nosend_1": "Ой!",
 
   // Looks like FreeStuff doesn't have the permission to send messages in {channel}!
-  "cmd_resend_nosend_2": "",
+  "cmd_resend_nosend_2": "Схоже, що FreeStuff не має дозволу на надсилання повідомлень у {channel}!",
 
   // Uh oh!
   "cmd_resend_nothing_free_1": "Ух, ох!",
