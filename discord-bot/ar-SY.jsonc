@@ -75,7 +75,7 @@
   "announcement_price_timed": "",
 
   // **Free to play** until {date}
-  "announcement_price_timed_until": "",
+  "announcement_price_timed_until": "مُتاحة للعب **مجاناً** حتى تاريخ {date}",
 
   // Free
   "announcement_pricetag_free": "مجّاناً",
