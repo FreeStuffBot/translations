@@ -29,17 +29,77 @@
   // Free Game!
   "announcement_header": "¡Juego gratis!",
 
+  // **Free**
+  "announcement_noprice_assets": "**Gratis**",
+
+  // **Free** until {date}
+  "announcement_noprice_assets_until": "**Gratis** hasta el {date}",
+
+  // **Free** until {date}
+  "announcement_noprice_debug_until": "**Gratis** hasta el {date}",
+
+  // Included in **Game Pass**
+  "announcement_noprice_gamepass": "Incluido en **Game Pass**",
+
+  // Included in **Game Pass** until {date}
+  "announcement_noprice_gamepass_until": "Incluido en **Game Pass** hasta el {date}",
+
+  // **Free**
+  "announcement_noprice_keep": "**Gratis**",
+
+  // **Free** until {date}
+  "announcement_noprice_keep_until": "**Gratis** hasta el {date}",
+
+  // **Free on mobile**
+  "announcement_noprice_mobile": "**Gratis en móviles**",
+
+  // **Free on mobile** until {date}
+  "announcement_noprice_mobile_until": "**Gratis en móviles** hasta el {date}",
+
+  // Until {date}
+  "announcement_noprice_news_until": "Hasta el {date}",
+
+  // **Free**
+  "announcement_noprice_other": "**Gratis**",
+
+  // **Free** until {date}
+  "announcement_noprice_other_until": "**Gratis** hasta el {date}",
+
+  // **Free** for {platforms}
+  "announcement_noprice_playstation": "**Gratis** para {platforms}",
+
+  // **Free** for {platforms} until {date}
+  "announcement_noprice_playstation_until": "**Gratis** para {platforms} hasta el {date}",
+
+  // Claim for **Free**
+  "announcement_noprice_prime": "Consíguelo **gratis**",
+
+  // Claim for **Free** until {date}
+  "announcement_noprice_prime_until": "Consíguelo **gratis** hasta el {date}",
+
+  // **Free to play**
+  "announcement_noprice_timed": "**Juego gratis**",
+
+  // **Free to play** until {date}
+  "announcement_noprice_timed_until": "**Juego gratis** hasta el {date}",
+
+  // 
+  "announcement_noprice_unknown": "",
+
+  // **Free** until {date}
+  "announcement_noprice_unknown_until": "**Gratis** hasta el {date}",
+
   // {prices}
   "announcement_price_assets": "{prices}",
 
   // {prices} until {date}
   "announcement_price_assets_until": "{prices} hasta el {date}",
 
-  // Claim for **Free**
-  "announcement_price_gamepass": "Consíguelo **gratis**",
+  // Included in **Game Pass**
+  "announcement_price_gamepass": "Incluido en **Game Pass**",
 
-  // Claim for **Free** until {date}
-  "announcement_price_gamepass_until": "Consíguelo **gratis** hasta el {date}",
+  // Included in **Game Pass** until {date}
+  "announcement_price_gamepass_until": "Incluido en **Game Pass** hasta el {date}",
 
   // {prices}
   "announcement_price_generic": "{prices}",

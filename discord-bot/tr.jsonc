@@ -29,17 +29,77 @@
   // Free Game!
   "announcement_header": "Ücretsiz Oyun!",
 
+  // **Free**
+  "announcement_noprice_assets": "**Ücretsiz**",
+
+  // **Free** until {date}
+  "announcement_noprice_assets_until": "{date} tarihine kadar **Ücretsiz**",
+
+  // **Free** until {date}
+  "announcement_noprice_debug_until": "{date} tarihine kadar **Ücretsiz**",
+
+  // Included in **Game Pass**
+  "announcement_noprice_gamepass": "**Game Pass**'e dahil",
+
+  // Included in **Game Pass** until {date}
+  "announcement_noprice_gamepass_until": "{date} tarihine kadar **Game Pass**'e dahil",
+
+  // **Free**
+  "announcement_noprice_keep": "**Ücretsiz**",
+
+  // **Free** until {date}
+  "announcement_noprice_keep_until": "{date} tarihine kadar **Ücretsiz**",
+
+  // **Free on mobile**
+  "announcement_noprice_mobile": "**Mobil'de Ücretsiz**",
+
+  // **Free on mobile** until {date}
+  "announcement_noprice_mobile_until": "{date} tarihine kadar **Mobil'de Ücretsiz**",
+
+  // Until {date}
+  "announcement_noprice_news_until": "{date} tarihine kadar",
+
+  // **Free**
+  "announcement_noprice_other": "**Ücretsiz**",
+
+  // **Free** until {date}
+  "announcement_noprice_other_until": "{date} tarihine kadar **Ücretsiz**",
+
+  // **Free** for {platforms}
+  "announcement_noprice_playstation": "{platforms} için **Ücretsiz**",
+
+  // **Free** for {platforms} until {date}
+  "announcement_noprice_playstation_until": "{date} tarihine kadar {platforms} için **Ücretsiz**",
+
+  // Claim for **Free**
+  "announcement_noprice_prime": "**Ücretsiz** olarak alın",
+
+  // Claim for **Free** until {date}
+  "announcement_noprice_prime_until": "{date} tarihine kadar **Ücretsiz** olarak alın",
+
+  // **Free to play**
+  "announcement_noprice_timed": "**Oynaması Ücretsiz**",
+
+  // **Free to play** until {date}
+  "announcement_noprice_timed_until": "{date} tarihine kadar **Oynaması Ücretsiz**",
+
+  // 
+  "announcement_noprice_unknown": "",
+
+  // **Free** until {date}
+  "announcement_noprice_unknown_until": "{date} tarihine kadar **Ücretsiz**",
+
   // {prices}
   "announcement_price_assets": "{prices}",
 
   // {prices} until {date}
   "announcement_price_assets_until": "{date} tarihine kadar {prices}",
 
-  // Claim for **Free**
-  "announcement_price_gamepass": "**Ücretsiz** olarak alın",
+  // Included in **Game Pass**
+  "announcement_price_gamepass": "**Game Pass**'e dahil",
 
-  // Claim for **Free** until {date}
-  "announcement_price_gamepass_until": "{date} tarihine kadar **Ücretsiz** olarak alın",
+  // Included in **Game Pass** until {date}
+  "announcement_price_gamepass_until": "{date} tarihine kadar **Game Pass**'e dahil",
 
   // {prices}
   "announcement_price_generic": "{prices}",

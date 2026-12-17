@@ -29,17 +29,77 @@
   // Free Game!
   "announcement_header": "Nemokamas žaidimas!",
 
+  // **Free**
+  "announcement_noprice_assets": "**Nemokamai**",
+
+  // **Free** until {date}
+  "announcement_noprice_assets_until": "**Nemokamai** iki {date}",
+
+  // **Free** until {date}
+  "announcement_noprice_debug_until": "**Nemokamai** iki {date}",
+
+  // Included in **Game Pass**
+  "announcement_noprice_gamepass": "Įtraukta į **Game Pass**",
+
+  // Included in **Game Pass** until {date}
+  "announcement_noprice_gamepass_until": "Įtraukta į **Game Pass** iki {date}",
+
+  // **Free**
+  "announcement_noprice_keep": "**Nemokamai**",
+
+  // **Free** until {date}
+  "announcement_noprice_keep_until": "**Nemokamai** iki {date}",
+
+  // **Free on mobile**
+  "announcement_noprice_mobile": "**Nemokamai mobiliesiems**",
+
+  // **Free on mobile** until {date}
+  "announcement_noprice_mobile_until": "**Nemokamai mobiliesiems** iki {date}",
+
+  // Until {date}
+  "announcement_noprice_news_until": "Iki {date}",
+
+  // **Free**
+  "announcement_noprice_other": "**Nemokamai**",
+
+  // **Free** until {date}
+  "announcement_noprice_other_until": "**Nemokamai** iki {date}",
+
+  // **Free** for {platforms}
+  "announcement_noprice_playstation": "**Nemokamai** platformoms {platforms}",
+
+  // **Free** for {platforms} until {date}
+  "announcement_noprice_playstation_until": "**Nemokamai** platformoms {platforms} iki {date}",
+
+  // Claim for **Free**
+  "announcement_noprice_prime": "Atsiimk **nemokamai**",
+
+  // Claim for **Free** until {date}
+  "announcement_noprice_prime_until": "Atsiimk **nemokamai** iki {date}",
+
+  // **Free to play**
+  "announcement_noprice_timed": "**Žaisk nemokamai**",
+
+  // **Free to play** until {date}
+  "announcement_noprice_timed_until": "**Žaisk nemokamai** iki {date}",
+
+  // 
+  "announcement_noprice_unknown": "",
+
+  // **Free** until {date}
+  "announcement_noprice_unknown_until": "**Nemokamai** iki {date}",
+
   // {prices}
   "announcement_price_assets": "",
 
   // {prices} until {date}
   "announcement_price_assets_until": "",
 
-  // Claim for **Free**
-  "announcement_price_gamepass": "",
+  // Included in **Game Pass**
+  "announcement_price_gamepass": "Įtraukta į **Game Pass**",
 
-  // Claim for **Free** until {date}
-  "announcement_price_gamepass_until": "",
+  // Included in **Game Pass** until {date}
+  "announcement_price_gamepass_until": "Įtraukta į **Game Pass** iki {date}",
 
   // {prices}
   "announcement_price_generic": "",

@@ -29,17 +29,77 @@
   // Free Game!
   "announcement_header": "لعبة مجانية!",
 
+  // **Free**
+  "announcement_noprice_assets": "**مجّاناً**",
+
+  // **Free** until {date}
+  "announcement_noprice_assets_until": "**مجّاناً** حتى {date}",
+
+  // **Free** until {date}
+  "announcement_noprice_debug_until": "**مجّاناً** حتى {date}",
+
+  // Included in **Game Pass**
+  "announcement_noprice_gamepass": "متوفرة ضمن **Game Pass**",
+
+  // Included in **Game Pass** until {date}
+  "announcement_noprice_gamepass_until": "متوفرة ضمن **Game Pass** حتى {date}",
+
+  // **Free**
+  "announcement_noprice_keep": "**مجّاناً**",
+
+  // **Free** until {date}
+  "announcement_noprice_keep_until": "**مجّاناً** حتى {date}",
+
+  // **Free on mobile**
+  "announcement_noprice_mobile": "**مجّاناً على الهاتف المحمول**",
+
+  // **Free on mobile** until {date}
+  "announcement_noprice_mobile_until": "**مجّاناً على الهاتف المحمول** حتى {date}",
+
+  // Until {date}
+  "announcement_noprice_news_until": "حتى {date}",
+
+  // **Free**
+  "announcement_noprice_other": "**مجّاناً**",
+
+  // **Free** until {date}
+  "announcement_noprice_other_until": "**مجّاناً** حتى {date}",
+
+  // **Free** for {platforms}
+  "announcement_noprice_playstation": "**مجّاناً** على {platforms}",
+
+  // **Free** for {platforms} until {date}
+  "announcement_noprice_playstation_until": "**مجّاناً** على {platforms} حتى {date}",
+
+  // Claim for **Free**
+  "announcement_noprice_prime": "احصل عليها **مجّاناً**",
+
+  // Claim for **Free** until {date}
+  "announcement_noprice_prime_until": "احصل عليها **مجّاناً** حتى {date}",
+
+  // **Free to play**
+  "announcement_noprice_timed": "**العب مجّاناً**",
+
+  // **Free to play** until {date}
+  "announcement_noprice_timed_until": "**العب مجّاناً** حتى {date}",
+
+  // 
+  "announcement_noprice_unknown": "",
+
+  // **Free** until {date}
+  "announcement_noprice_unknown_until": "**مجّاناً** حتى {date}",
+
   // {prices}
   "announcement_price_assets": "",
 
   // {prices} until {date}
   "announcement_price_assets_until": "",
 
-  // Claim for **Free**
-  "announcement_price_gamepass": "",
+  // Included in **Game Pass**
+  "announcement_price_gamepass": "متوفرة ضمن **Game Pass**",
 
-  // Claim for **Free** until {date}
-  "announcement_price_gamepass_until": "",
+  // Included in **Game Pass** until {date}
+  "announcement_price_gamepass_until": "متوفرة ضمن **Game Pass** حتى {date}",
 
   // {prices}
   "announcement_price_generic": "",

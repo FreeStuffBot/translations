@@ -29,17 +29,77 @@
   // Free Game!
   "announcement_header": "Hra zadarmo!",
 
+  // **Free**
+  "announcement_noprice_assets": "**Zadarmo**",
+
+  // **Free** until {date}
+  "announcement_noprice_assets_until": "**Zadarmo** do {date}",
+
+  // **Free** until {date}
+  "announcement_noprice_debug_until": "**Zadarmo** do {date}",
+
+  // Included in **Game Pass**
+  "announcement_noprice_gamepass": "Súčasťou **Game Pass**",
+
+  // Included in **Game Pass** until {date}
+  "announcement_noprice_gamepass_until": "Súčasťou **Game Pass** do {date}",
+
+  // **Free**
+  "announcement_noprice_keep": "**Zadarmo**",
+
+  // **Free** until {date}
+  "announcement_noprice_keep_until": "**Zadarmo** do {date}",
+
+  // **Free on mobile**
+  "announcement_noprice_mobile": "**Zadarmo na mobile**",
+
+  // **Free on mobile** until {date}
+  "announcement_noprice_mobile_until": "**Zadarmo na mobile** do {date}",
+
+  // Until {date}
+  "announcement_noprice_news_until": "Do {date}",
+
+  // **Free**
+  "announcement_noprice_other": "**Zadarmo**",
+
+  // **Free** until {date}
+  "announcement_noprice_other_until": "**Zadarmo** do {date}",
+
+  // **Free** for {platforms}
+  "announcement_noprice_playstation": "**Zadarmo** pre {platforms}",
+
+  // **Free** for {platforms} until {date}
+  "announcement_noprice_playstation_until": "**Zadarmo** pre {platforms} do {date}",
+
+  // Claim for **Free**
+  "announcement_noprice_prime": "Získaj **zadarmo**",
+
+  // Claim for **Free** until {date}
+  "announcement_noprice_prime_until": "Získaj **zadarmo** do {date}",
+
+  // **Free to play**
+  "announcement_noprice_timed": "**Hraj zadarmo**",
+
+  // **Free to play** until {date}
+  "announcement_noprice_timed_until": "**Hraj zadarmo** do {date}",
+
+  // 
+  "announcement_noprice_unknown": "",
+
+  // **Free** until {date}
+  "announcement_noprice_unknown_until": "**Zadarmo** do {date}",
+
   // {prices}
   "announcement_price_assets": "{prices}",
 
   // {prices} until {date}
   "announcement_price_assets_until": "{prices} do {date}",
 
-  // Claim for **Free**
-  "announcement_price_gamepass": "Získaj **zadarmo**",
+  // Included in **Game Pass**
+  "announcement_price_gamepass": "Súčasťou **Game Pass**",
 
-  // Claim for **Free** until {date}
-  "announcement_price_gamepass_until": "Získaj **zadarmo** do {date}",
+  // Included in **Game Pass** until {date}
+  "announcement_price_gamepass_until": "Súčasťou **Game Pass** do {date}",
 
   // {prices}
   "announcement_price_generic": "{prices}",

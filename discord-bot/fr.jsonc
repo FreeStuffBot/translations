@@ -29,16 +29,76 @@
   // Free Game!
   "announcement_header": "Jeu gratuit !",
 
+  // **Free**
+  "announcement_noprice_assets": "",
+
+  // **Free** until {date}
+  "announcement_noprice_assets_until": "",
+
+  // **Free** until {date}
+  "announcement_noprice_debug_until": "",
+
+  // Included in **Game Pass**
+  "announcement_noprice_gamepass": "",
+
+  // Included in **Game Pass** until {date}
+  "announcement_noprice_gamepass_until": "",
+
+  // **Free**
+  "announcement_noprice_keep": "",
+
+  // **Free** until {date}
+  "announcement_noprice_keep_until": "",
+
+  // **Free on mobile**
+  "announcement_noprice_mobile": "",
+
+  // **Free on mobile** until {date}
+  "announcement_noprice_mobile_until": "",
+
+  // Until {date}
+  "announcement_noprice_news_until": "",
+
+  // **Free**
+  "announcement_noprice_other": "",
+
+  // **Free** until {date}
+  "announcement_noprice_other_until": "",
+
+  // **Free** for {platforms}
+  "announcement_noprice_playstation": "",
+
+  // **Free** for {platforms} until {date}
+  "announcement_noprice_playstation_until": "",
+
+  // Claim for **Free**
+  "announcement_noprice_prime": "",
+
+  // Claim for **Free** until {date}
+  "announcement_noprice_prime_until": "",
+
+  // **Free to play**
+  "announcement_noprice_timed": "",
+
+  // **Free to play** until {date}
+  "announcement_noprice_timed_until": "",
+
+  // 
+  "announcement_noprice_unknown": "",
+
+  // **Free** until {date}
+  "announcement_noprice_unknown_until": "",
+
   // {prices}
   "announcement_price_assets": "{prices}",
 
   // {prices} until {date}
   "announcement_price_assets_until": "{prices} jusqu'au {date}",
 
-  // Claim for **Free**
+  // Included in **Game Pass**
   "announcement_price_gamepass": "Obtiens-le **gratuitement**",
 
-  // Claim for **Free** until {date}
+  // Included in **Game Pass** until {date}
   "announcement_price_gamepass_until": "Obtiens-le **gratuitement** jusqu'au {date}",
 
   // {prices}
